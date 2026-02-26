@@ -1,0 +1,794 @@
+.form-login {
+    background-color: aliceblue;
+    max-width: 300px;
+    display: block;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid aliceblue;
+    border-radius: 30px;
+}
+
+input {
+    margin: 10px auto;
+    border: 1px solid blue;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.button1 {
+    background-color: rgb(30, 83, 168);
+    border: 2px solid blue;
+    color: white;
+    padding: 8px;
+    border-radius: 10px;
+    margin: auto;
+    width: 200px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 190px;
+    height: 150px;
+    object-fit: cover;
+    border: 2px solid white;
+}
+
+.pwd-field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+#pwd1 {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#pwd-btn {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.navbar6 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 1rem 2rem;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Mobile Styling */
+.tog-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .tog-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        background-color: #333;
+        padding: 1rem;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
+
+.calculator {
+    width: 320px;
+    background: #333;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+#display {
+    width: 100%;
+    height: 50px;
+    font-size: 1.5rem;
+    text-align: right;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: none;
+    background: #eee;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    /* 4 equal columns */
+    gap: 10px;
+}
+
+button {
+    padding: 20px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #555;
+    color: white;
+}
+
+button:hover {
+    background: #777;
+}
+
+.btn-equal {
+    background: #ff9500;
+    grid-row: span 2;
+}
+
+/* Makes '=' taller */
+.btn-clear {
+    background: #ff3b30;
+}
+
+.btn-zero {
+    grid-column: span 2;
+}
+
+:root {
+    /* Light Mode Colors */
+    --bg-color: #ffffff;
+    --text-color: #333333;
+    --btn-bg: #eeeeee;
+}
+
+body.dark-mode {
+    /* Dark Mode Colors */
+    --bg-color: #1a1a1a;
+    --text-color: #f5f5f5;
+    --btn-bg: #333333;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background 0.3s, color 0.3s;
+    /* Smooth fade effect */
+    font-family: sans-serif;
+}
+
+.theme-btn {
+    padding: 10px 20px;
+    background-color: var(--btn-bg);
+    color: var(--text-color);
+    border: 1px solid #ccc;
+    cursor: pointer;
+}
+
+.result-card {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+}
+
+#userForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+}
+
+#myParagraph {
+    transition: opacity 0.3s ease;
+    /* Adds a smooth feel */
+}
+
+.hidden {
+    display: none;
+}
+
+.card-grid {
+    display: grid;
+    /* This line creates the responsiveness: */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.card-image {
+    height: 180px;
+    background-color: #ddd;
+    /* Placeholder color */
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.card-content h3 {
+    margin-top: 0;
+}
+
+.card-content button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.input-container {
+    max-width: 400px;
+    font-family: sans-serif;
+}
+
+textarea {
+    width: 100%;
+    height: 120px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    resize: vertical;
+    /* Allows user to resize height only */
+}
+
+.counter-text {
+    text-align: right;
+    font-size: 0.85rem;
+    color: #666;
+    margin-top: 5px;
+}
+
+/* Optional: Change color when approaching limit */
+.warning {
+    color: #e67e22;
+    font-weight: bold;
+}
+
+/* Basic Navbar Styling */
+.navbar {
+    list-style: none;
+    display: flex;
+    background-color: #333;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar li {
+    position: relative;
+    /* Anchor for the dropdown */
+}
+
+.navbar a {
+    display: block;
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+}
+
+/* 1. Hide the dropdown content by default */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #444;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    list-style: none;
+    padding: 0;
+}
+
+/* 2. Show the dropdown when the parent is hovered */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Styling the links inside the dropdown */
+.dropdown-content li a {
+    padding: 12px 16px;
+    border-bottom: 1px solid #555;
+}
+
+.dropdown-content li a:hover {
+    background-color: #555;
+}
+
+/* The Background Overlay */
+.modal {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    z-index: 1000;
+    /* Sits on top of everything */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Semi-transparent black */
+}
+
+/* The Content Box */
+.modal-content {
+    background-color: #fff;
+    margin: 15% auto;
+    /* Centered with top margin */
+    padding: 20px;
+    border-radius: 8px;
+    width: 50%;
+    /* Adjust as needed */
+    position: relative;
+}
+
+/* Close Button (X) */
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.slides img {
+    display: none;
+    /* Hide all images by default */
+}
+
+.slides img.active {
+    display: block;
+    /* Only show the one with the 'active' class */
+}
+
+/* Optional: Basic button styling */
+.slider-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+button {
+    cursor: pointer;
+    padding: 10px;
+    margin: 5px;
+}
+.main-header {
+    position: -webkit-sticky; /* Support for older Safari */
+    position: sticky;         /* Modern browsers */
+    top: 0;                   /* Stick to the very top */
+    z-index: 1000;            /* Ensure it stays above other content */
+    
+    /* Styling for visibility */
+    background-color: #333;
+    color: white;
+    padding: 1rem;
+    width: 100%;
+}
+
+/* Basic nav styling */
+.main-header ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+}
+
+.main-header a {
+    color: white;
+    text-decoration: none;
+}
+ul { list-style-type: none; padding: 0; }
+li { 
+    margin: 5px 0; 
+    padding: 10px; 
+    display: flex; 
+    justify-content: space-between; 
+}
+.delete-btn { color: red; cursor: pointer; }
+.typewriter h1 {
+  overflow: hidden; /* Hide the text until revealed */
+  border-right: .15em solid orange; /* The blinking cursor */
+  white-space: nowrap; /* Keep text on a single line */
+  margin: 0 auto; 
+  letter-spacing: .15em; 
+  width: 0; /* Start with no width */
+  animation: 
+    typing 3.5s steps(24, end) forwards, /* 24 = number of characters */
+    blink-caret .75s step-end infinite;
+}
+
+/* The typing animation */
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+/* The cursor blinking animation */
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: orange; }
+}
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+  background-color: #f1f1f1;
+}
+
+.accordion-header {
+  width: 100%;
+  padding: 15px;
+  text-align: left;
+  cursor: pointer;
+  border: none;
+  background: #ccc;
+  outline: none;
+}
+#toTopBtn {
+    display: none; /* Hidden by default */
+    position: fixed;
+    bottom: 20px;
+    right: 30px;
+    z-index: 99;
+    padding: 15px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#toTopBtn:hover { background-color: #555; }
+.rating {
+    display: flex;
+    flex-direction: row-reverse; /* Fixes the reverse HTML order */
+    justify-content: center;
+    font-size: 2rem;
+}
+
+.rating input { display: none; } /* Hide the actual radio buttons */
+
+.rating label {
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+/* Hover and Checked states */
+.rating input:checked ~ label,
+.rating label:hover,
+.rating label:hover ~ label {
+    color: #f5b301; /* Gold color */
+}
+.tabcontent { display: none; }
+.tab button.active { background-color: #ccc; }
+.pricing-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap; /* Allows wrapping on smaller screens */
+  padding: 20px;
+}
+
+.pricing-card {
+  flex: 1;
+  min-width: 280px; /* Prevents cards from getting too thin */
+  max-width: 350px;
+  border: 1px solid #ddd;
+  text-align: center;
+  padding: 30px;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+/* Featured Plan Styling */
+.pricing-card.featured {
+  border: 2px solid #007bff;
+  transform: scale(1.05); /* Makes the Pro plan stand out */
+}
+
+/* Responsive Breakpoint */
+@media (max-width: 768px) {
+  .pricing-container {
+    flex-direction: column; /* Stack vertically on mobile */
+    align-items: center;
+  }
+}
+.sidebar {
+  height: 100%;
+  width: 250px;
+  position: fixed;
+  left: -250px; /* Hidden by default */
+  top: 0;
+  background-color: #111;
+  transition: 0.3s; /* Smooth sliding effect */
+  padding-top: 60px;
+}
+
+.sidebar.active {
+  left: 0; /* Slide in */
+}
+
+.sidebar a {
+  padding: 10px 25px;
+  text-decoration: none;
+  font-size: 20px;
+  color: white;
+  display: block;
+}
+.product-card {
+  width: 300px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: #fff;
+}
+
+/* 1. Lift Effect on Hover */
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* 2. Image Zoom Effect */
+.img-container img {
+  width: 100%;
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+/* 3. Slide-up Button Effect */
+.buy-btn {
+  position: absolute;
+  bottom: -50px; /* Hidden below the card */
+  left: 50%;
+  transform: translateX(-50%);
+  transition: bottom 0.3s ease;
+}
+
+.product-card:hover .buy-btn {
+  bottom: 20px; /* Slides into view */
+}
+footer {
+  background: #222;
+  color: #fff;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap; /* Allows wrapping on small screens */
+  gap: 30px;
+}
+
+.social-icons a {
+  font-size: 24px;
+  margin-right: 15px;
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #007bff; /* Color shift on hover */
+}
+
+/* Mobile Breakpoint */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+/* Default / Light Theme */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #333333;
+  --primary-color: #3498db;
+}
+
+/* Blue Theme */
+[data-theme="blue"] {
+  --bg-color: #001f3f;
+  --text-color: #e7f1ff;
+  --primary-color: #0074d9;
+}
+
+/* Pink Theme */
+[data-theme="pink"] {
+  --bg-color: #fff0f6;
+  --text-color: #a61e4d;
+  --primary-color: #f06595;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: all 0.3s ease; /* Smooth color transitions */
+}
+.search-wrapper { position: relative; width: 300px; }
+#suggestionList {
+  position: absolute;
+  width: 100%;
+  background: white;
+  border: 1px solid #ddd;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  z-index: 10;
+}
+#suggestionList li { padding: 10px; cursor: pointer; }
+#suggestionList li:hover { background-color: #f0f0f0; }
+.cart-icon { position: relative; font-size: 24px; }
+#cart-count {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background: red;
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 12px;
+}
+.upload-box {
+  width: 300px;
+  height: 200px;
+  border: 2px dashed #007bff;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease;
+}
+.upload-box.drag-over {
+  background-color: rgba(0, 123, 255, 0.1); /* Visual feedback */
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.item {
+  width: 200px;
+  transition: transform 0.3s ease;
+}
+
+/* The magic class that hides unselected items */
+.item.hide {
+  display: none;
+}
+
+.btn.active {
+  background-color: #007bff;
+  color: whitesmoke;
+}
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+  background-color: #f9f9f9;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 200px; /* Adjust based on content size */
+  padding: 10px;
+}
+
+.faq-question {
+  width: 100%;
+  text-align: left;
+  padding: 15px;
+  background:rgb(120, 112, 33);
+  border: 1px solid #ddd;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+}
+
+.faq-item.active .icon { transform: rotate(45deg); } 
+:root {
+  --sidebar-width: 240px;
+}
+
+.dashboard-container {
+  display: grid;
+  grid-template-columns: var(--sidebar-width) 1fr;
+  grid-template-areas: "sidebar main";
+  height: 100vh;
+}
+
+.sidebar {
+  grid-area: sidebar;
+  background-color: #21232d;
+  color: #9e9ea4;
+  transition: all 0.5s ease-in-out;
+}
+
+.main-content {
+  grid-area: main;
+  overflow-y: auto;
+  background-color: #f9fafb;
+}
+
+/* Mobile Responsive Breakpoint */
+@media screen and (max-width: 768px) {
+  .dashboard-container {
+    grid-template-columns: 1fr;
+    grid-template-areas: "main";
+  }
+
+  .sidebar {
+    position: absolute;
+    left: -240px; /* Hide sidebar off-screen */
+    width: 240px;
+    height: 100%;
+    z-index: 100;
+  }
+
+  .sidebar.active {
+    left: 0; /* Slide in on click */
+  }
+}
+
+.main-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+.pg-btn {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  background: gray;
+  cursor: pointer;
+}
+.pg-btn.active {
+  background-color: #007bff;
+  color: white;
+  border-color: #007bff;
+}
